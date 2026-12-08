@@ -13,3 +13,10 @@ Tia May
 Tio Ben
 Mary Jane Watson
 Gwen Stacy
+
+## Peliculas
+
+- Spiderman: No way home
+- Spiderman: Far from home
+- Spiderman: Into the spider-verse
+- Spiderman: HomeComing
