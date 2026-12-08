@@ -2,7 +2,7 @@
 name: Témplate para bugs de software
 about: Create a report to help us improve
 title: 'Bug: '
-labels: bug, enhancement
+labels: bug, enhancement, Mejora de software
 assignees: Daniel-21MM
 
 ---
