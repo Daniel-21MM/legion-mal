@@ -6,3 +6,10 @@ Spiderman es un superheroe ficticio creado por StanLee. Su primera aparicion fue
 
 - Doctor Octopus
 - Green Goblin
+
+## Familiares
+
+Tia May
+Tio Ben
+Mary Jane Watson
+Gwen Stacy
