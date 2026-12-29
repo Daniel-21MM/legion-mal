@@ -2,9 +2,18 @@ name: Reclutamiento de Agente
 
 on: push
 
-jobs: 
-    reporte-de-reclutamiento:
-        runs-on: ubuntu-latest
-        steps:
-            - name: El agente se presenta
-              run: echo "Soy Lex Luthor, el agente de reclutamiento de la Liga de la Justicia. Estoy aquí para ayudarte a encontrar los mejores talentos para nuestra causa. ¡Vamos a trabajar juntos para hacer del mundo un lugar mejor!"
+jobs:
+  reporte-de-reclutamiento:
+    runs-on: ubuntu-latest
+    steps:
+      - name: El agente se presenta
+        run: |
+          echo "Soy Lex Luthor, el agente de reclutamiento de la Liga de la Justicia. Estoy aquí para ayudarte a encontrar los mejores talentos para nuestra causa. ¡Vamos a trabajar juntos para hacer del mundo un lugar mejor!"
+
+      - name: Reporte de identidad
+        run: |
+          echo "Mi identidad es Lex Luthor, un empresario y científico con habilidades excepcionales en tecnología y estrategia. Mi objetivo es reclutar individuos con habilidades únicas para unirse a la Liga de la Justicia y contribuir a nuestra misión de proteger al mundo."
+          echo "Nombre clave ${{ github.actor }}"
+          echo "Repo: ${{ github.repository }}"
+          echo "Operacion: ${{ github.sha }}"
+          echo "Metadata: ${{ toJSON(github) }}"
