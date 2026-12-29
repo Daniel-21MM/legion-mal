@@ -1,0 +1,10 @@
+name: Reclutamiento de Agente
+
+on: push
+
+jobs: 
+    reporte-de-reclutamiento:
+        runs-on: ubuntu-latest
+        steps:
+            - name: El agente se presenta
+              run: echo "Soy Lex Luthor, el agente de reclutamiento de la Liga de la Justicia. Estoy aquí para ayudarte a encontrar los mejores talentos para nuestra causa. ¡Vamos a trabajar juntos para hacer del mundo un lugar mejor!"
